@@ -30,3 +30,7 @@ Inside `EDA.ipynb`, a multi-modal `ColumnTransformer` + `Pipeline` fuses circuit
 - **Domain:** Motorsport Telemetry and Championship Forecasting
 
 This project is structured for reproducible exploration and clean deployment on Streamlit Community Cloud.
+
+## Live App
+
+- Live Demo: https://f12026prediction-hyzwbtgaxn2ycggc6wapp9u.streamlit.app/
